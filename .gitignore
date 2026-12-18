@@ -2,3 +2,9 @@ node_modules/
 .npm-cache/
 coverage/
 dist/
+
+// Agents configurations
+.agents/
+
+// Codex configurations
+.codex/
