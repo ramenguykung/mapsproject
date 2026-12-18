@@ -16,11 +16,11 @@
     "release:check": "npm run check && npm run test:release"
   },
   "devDependencies": {
-    "eslint": "10.9.1",
+    "eslint": "^10.17.0",
     "javascript-obfuscator": "5.6.0",
     "jsdom": "29.1.1",
     "typescript": "7.0.2",
-    "vitest": "4.1.11",
+    "vitest": "^4.1.12",
     "wme-sdk-typings": "https://web-assets.waze.com/wme_sdk_docs/production/latest/wme-sdk-typings.tgz"
   }
 }
